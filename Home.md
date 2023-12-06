@@ -2,6 +2,8 @@
 
 ## Heading 2
 
+![screenshot](https://github.com/irina-tn/lecture0/blob/master/image%20(5).png?raw=true)
+
 ### Heading 3
 
 | Information type | Description |
@@ -12,3 +14,5 @@
 
 | hello | world |
 --- | --- 
+
+[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
