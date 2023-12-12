@@ -23,3 +23,15 @@
 <a href="https://www.youtube.com/watch?v=gset79KMmt0">
 <img src="https://img.youtube.com/vi/gset79KMmt0/0.jpg" style="width:100%;">
 </div>
+
+````
+```
+Look! You can see my backticks.
+```
+````
+
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
